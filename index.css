@@ -1,0 +1,63 @@
+.bg-color{
+    background-color: aliceblue;
+}
+
+.btn {
+
+padding: 12px 24px;
+font-size: 16px;
+margin-bottom: 20px;
+color: #ffffff;
+background: linear-gradient(45deg, #f60303, hsl(0, 96%, 50%));
+border: none;
+border-radius: 8px;
+cursor: pointer;
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn:hover {
+transform: scale(1.05);
+box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+.btn:active {
+animation: clickEffect 0.3s ease;
+}
+
+@keyframes clickEffect {
+0% { transform: scale(1); }
+50% { transform: scale(0.9); }
+100% { transform: scale(1); }
+}
+
+#searchBox{
+    height: 50px;
+    margin-top: 10px;
+}
+
+.btnn{
+    margin-top: 10px !important;
+    font-weight: 500;
+    text-align: center !important;
+    font-size: 14px !important;
+    width: 120px !important;
+    height: 50px !important;
+    color: white !important;
+    background: linear-gradient(45deg, #f60303, #ff0000) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+}
+
+.btnn:hover{
+    transform: scale(1.05) !important;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3) !important;
+}
+
+
+body{
+    background:black;
+}
+
+.btn{
+    padding:10px 20px;
+}
